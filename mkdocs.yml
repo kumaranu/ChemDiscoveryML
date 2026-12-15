@@ -1,0 +1,72 @@
+site_name: ChemDiscoveryML
+site_description: A QSAR platform for predicting molecular properties and prioritizing compounds for drug discovery
+site_author: Anu Kumar
+site_url: https://github.com/kumaranu/ChemDiscoveryML
+
+repo_name: kumaranu/ChemDiscoveryML
+repo_url: https://github.com/kumaranu/ChemDiscoveryML
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: blue
+    accent: cyan
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+plugins:
+  - search
+  - mkdocstrings:
+      default_handler: python
+      handlers:
+        python:
+          options:
+            show_source: true
+            heading_level: 3
+
+nav:
+  - Home: index.md
+  - Getting Started: getting_started.md
+  - User Guide:
+    - Overview: guide/overview.md
+    - Descriptors: guide/descriptors.md
+    - Scaffold Splitting: guide/scaffold_splitting.md
+    - Cross-Validation: guide/cross_validation.md
+    - Model Evaluation: guide/model_evaluation.md
+    - Chemical Space Analysis: guide/chemical_space.md
+    - QSAR Training: guide/qsar_training.md
+  - Examples:
+    - Quick Start: examples/quick_start.md
+    - Workflow: examples/workflow.md
+    - Integration: examples/integration.md
+  - API Reference:
+    - qsar_models: api/qsar_models.md
+    - scaffold_splitting: api/scaffold_splitting.md
+    - cross_validation: api/cross_validation.md
+    - model_evaluation: api/model_evaluation.md
+    - chemical_space_analysis: api/chemical_space.md
+  - Contributing: contributing.md
+  - FAQ: faq.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:pymdownx.emoji.twemoji
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - admonition
+  - attr_list
+  - md_in_html
