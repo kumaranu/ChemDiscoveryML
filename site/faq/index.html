@@ -1,0 +1,2127 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A QSAR platform for predicting molecular properties and prioritizing compounds for drug discovery">
+      
+      
+        <meta name="author" content="Anu Kumar">
+      
+      
+        <link rel="canonical" href="https://github.com/kumaranu/ChemDiscoveryML/faq/">
+      
+      
+        <link rel="prev" href="../contributing/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>FAQ - ChemDiscoveryML</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#frequently-asked-questions" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="ChemDiscoveryML" class="md-header__button md-logo" aria-label="ChemDiscoveryML" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ChemDiscoveryML
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              FAQ
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kumaranu/ChemDiscoveryML" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kumaranu/ChemDiscoveryML
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="ChemDiscoveryML" class="md-nav__button md-logo" aria-label="ChemDiscoveryML" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ChemDiscoveryML
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kumaranu/ChemDiscoveryML" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kumaranu/ChemDiscoveryML
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting_started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/descriptors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Descriptors
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/scaffold_splitting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scaffold Splitting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/cross_validation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cross-Validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/model_evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Evaluation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/chemical_space/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chemical Space Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/qsar_training/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QSAR Training
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Examples
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Examples
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../examples/quick_start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../examples/workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../examples/integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/qsar_models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qsar_models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/scaffold_splitting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    scaffold_splitting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/cross_validation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cross_validation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/model_evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    model_evaluation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/chemical_space/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chemical_space_analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#installation-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation &amp; Setup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation &amp; Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-install-chemdiscoveryml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I install ChemDiscoveryML?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-are-the-system-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What are the system requirements?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-can-i-use-it-on-windowsmaclinux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Can I use it on Windows/Mac/Linux?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using the Library
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using the Library">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-the-difference-between-descriptors-and-fingerprints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's the difference between descriptors and fingerprints?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-why-should-i-use-scaffold-aware-splitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Why should I use scaffold-aware splitting?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-choose-between-xgboost-random-forest-and-linear-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I choose between XGBoost, Random Forest, and Linear models?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-fingerprint-should-i-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What fingerprint should I use?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#model-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Development
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Model Development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-many-molecules-do-i-need-for-a-qsar-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How many molecules do I need for a QSAR model?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-a-good-r2-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's a good R² value?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-improve-my-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I improve my model?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-the-difference-between-r2-and-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's the difference between R² and Q²?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-handle-imbalanced-classification-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I handle imbalanced classification datasets?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evaluation-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluation &amp; Validation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Evaluation &amp; Validation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-bedroc-and-when-should-i-use-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's BEDROC and when should I use it?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-know-if-my-model-is-overfit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I know if my model is overfit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-does-calibration-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What does calibration mean?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chemical-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chemical Space
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Chemical Space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-visualize-my-molecular-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I visualize my molecular dataset?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-detect-outliers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I detect outliers?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-does-coverage-analysis-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What does "coverage analysis" mean?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-integrate-chemdiscoveryml-with-moleculardockingkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I integrate ChemDiscoveryML with MolecularDockingKit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-can-i-use-chemdiscoveryml-in-a-production-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Can I use ChemDiscoveryML in a production API?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-rdkit-fails-to-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: RDKit fails to install
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-invalid-smiles-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: "Invalid SMILES" warnings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-tests-fail-with-import-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Tests fail with import errors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-memory-issues-with-large-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Memory issues with large datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contributing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contributing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-contribute" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I contribute?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-report-bugs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I report bugs?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#citation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Citation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Citation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-cite-chemdiscoveryml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I cite ChemDiscoveryML?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#installation-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installation &amp; Setup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation &amp; Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-install-chemdiscoveryml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I install ChemDiscoveryML?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-are-the-system-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What are the system requirements?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-can-i-use-it-on-windowsmaclinux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Can I use it on Windows/Mac/Linux?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using the Library
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using the Library">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-the-difference-between-descriptors-and-fingerprints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's the difference between descriptors and fingerprints?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-why-should-i-use-scaffold-aware-splitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Why should I use scaffold-aware splitting?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-choose-between-xgboost-random-forest-and-linear-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I choose between XGBoost, Random Forest, and Linear models?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-fingerprint-should-i-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What fingerprint should I use?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#model-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Development
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Model Development">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-many-molecules-do-i-need-for-a-qsar-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How many molecules do I need for a QSAR model?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-a-good-r2-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's a good R² value?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-improve-my-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I improve my model?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-the-difference-between-r2-and-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's the difference between R² and Q²?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-handle-imbalanced-classification-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I handle imbalanced classification datasets?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evaluation-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluation &amp; Validation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Evaluation &amp; Validation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-whats-bedroc-and-when-should-i-use-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What's BEDROC and when should I use it?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-know-if-my-model-is-overfit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I know if my model is overfit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-does-calibration-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What does calibration mean?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chemical-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chemical Space
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Chemical Space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-visualize-my-molecular-dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I visualize my molecular dataset?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-detect-outliers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I detect outliers?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-what-does-coverage-analysis-mean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: What does "coverage analysis" mean?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-integrate-chemdiscoveryml-with-moleculardockingkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I integrate ChemDiscoveryML with MolecularDockingKit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-can-i-use-chemdiscoveryml-in-a-production-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Can I use ChemDiscoveryML in a production API?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-rdkit-fails-to-install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: RDKit fails to install
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-invalid-smiles-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: "Invalid SMILES" warnings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-tests-fail-with-import-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Tests fail with import errors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-memory-issues-with-large-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: Memory issues with large datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contributing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contributing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-contribute" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I contribute?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-report-bugs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I report bugs?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#citation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Citation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Citation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#q-how-do-i-cite-chemdiscoveryml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q: How do I cite ChemDiscoveryML?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="frequently-asked-questions">Frequently Asked Questions</h1>
+<h2 id="installation-setup">Installation &amp; Setup</h2>
+<h3 id="q-how-do-i-install-chemdiscoveryml">Q: How do I install ChemDiscoveryML?</h3>
+<p>A: Clone the repository and install dependencies:</p>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/kumaranu/ChemDiscoveryML.git
+<span class="nb">cd</span><span class="w"> </span>ChemDiscoveryML
+pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+</code></pre></div>
+<h3 id="q-what-are-the-system-requirements">Q: What are the system requirements?</h3>
+<p>A: Python 3.8+, numpy, scipy, pandas, rdkit, scikit-learn, xgboost. See <code>requirements.txt</code> for full list.</p>
+<h3 id="q-can-i-use-it-on-windowsmaclinux">Q: Can I use it on Windows/Mac/Linux?</h3>
+<p>A: Yes! ChemDiscoveryML works on all platforms. RDKit can sometimes be tricky to install on Windows — conda is recommended:</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>install<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>rdkit
+</code></pre></div>
+<h2 id="using-the-library">Using the Library</h2>
+<h3 id="q-whats-the-difference-between-descriptors-and-fingerprints">Q: What's the difference between descriptors and fingerprints?</h3>
+<p>A: 
+- <strong>Descriptors</strong> are continuous numerical properties (e.g., molecular weight, LogP)
+- <strong>Fingerprints</strong> are binary vectors representing structural patterns (e.g., Morgan fingerprints)</p>
+<p>Use descriptors for interpretability, fingerprints for ML models.</p>
+<h3 id="q-why-should-i-use-scaffold-aware-splitting">Q: Why should I use scaffold-aware splitting?</h3>
+<p>A: <strong>Data leakage prevention!</strong> If you split randomly, structurally similar compounds might appear in both train and test sets, leading to overly optimistic performance estimates. Scaffold-aware splitting keeps similar compounds together.</p>
+<h3 id="q-how-do-i-choose-between-xgboost-random-forest-and-linear-models">Q: How do I choose between XGBoost, Random Forest, and Linear models?</h3>
+<p>A: 
+- <strong>XGBoost</strong>: Best predictive performance, but less interpretable
+- <strong>Random Forest</strong>: Good balance of performance and interpretability
+- <strong>Linear</strong>: Most interpretable, good for understanding relationships</p>
+<p>Start with XGBoost for best performance.</p>
+<h3 id="q-what-fingerprint-should-i-use">Q: What fingerprint should I use?</h3>
+<p>A: 
+- <strong>Morgan (default)</strong>: Most commonly used, good for drug discovery
+- <strong>MACCS</strong>: Structural keys, good for similarity searching
+- <strong>Topological</strong>: Less common, useful for path-based analysis</p>
+<p>Morgan fingerprints are recommended for most applications.</p>
+<h2 id="model-development">Model Development</h2>
+<h3 id="q-how-many-molecules-do-i-need-for-a-qsar-model">Q: How many molecules do I need for a QSAR model?</h3>
+<p>A: Minimum: 20-30 molecules. Ideal: 50-100+. QSAR models perform better with more diverse data.</p>
+<h3 id="q-whats-a-good-r2-value">Q: What's a good R² value?</h3>
+<p>A: Depends on context:
+- R² &gt; 0.7: Good model, useful for predictions
+- R² &gt; 0.8: Excellent model, reliable predictions
+- R² &lt; 0.5: Model is weak, needs improvement</p>
+<p>Always use cross-validation (not just test set R²).</p>
+<h3 id="q-how-do-i-improve-my-model">Q: How do I improve my model?</h3>
+<p>A: 
+1. Add more training data
+2. Try different fingerprint types
+3. Use hyperparameter optimization (grid search, Bayesian)
+4. Engineer new features
+5. Remove outliers
+6. Try different model types</p>
+<h3 id="q-whats-the-difference-between-r2-and-q2">Q: What's the difference between R² and Q²?</h3>
+<p>A: 
+- <strong>R²</strong> = performance on training/test set (can overfit)
+- <strong>Q²</strong> = performance during cross-validation (more realistic)</p>
+<p>Always report Q² or cross-validation metrics for fair comparison.</p>
+<h3 id="q-how-do-i-handle-imbalanced-classification-datasets">Q: How do I handle imbalanced classification datasets?</h3>
+<p>A: Use <code>StratifiedKFold</code> to maintain class balance across folds:</p>
+<div class="highlight"><pre><span></span><code><span class="n">cv_indices</span> <span class="o">=</span> <span class="n">CrossValidationStrategy</span><span class="o">.</span><span class="n">stratified_kfold</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">n_splits</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</code></pre></div>
+<h2 id="evaluation-validation">Evaluation &amp; Validation</h2>
+<h3 id="q-whats-bedroc-and-when-should-i-use-it">Q: What's BEDROC and when should I use it?</h3>
+<p>A: BEDROC (Boltzmann Enhanced Discrimination ROC) measures early recognition performance. Use for virtual screening when you care about finding actives early in a ranked list.</p>
+<h3 id="q-how-do-i-know-if-my-model-is-overfit">Q: How do I know if my model is overfit?</h3>
+<p>A: Compare metrics across train, validation, and test sets:
+- Large gap = overfitting
+- Small gap = good generalization</p>
+<p>Use cross-validation for robust estimates.</p>
+<h3 id="q-what-does-calibration-mean">Q: What does calibration mean?</h3>
+<p>A: A calibrated model's predicted probabilities match actual outcomes. Use <code>CalibrationAnalyzer</code> to check:</p>
+<div class="highlight"><pre><span></span><code><span class="n">ece</span> <span class="o">=</span> <span class="n">CalibrationAnalyzer</span><span class="o">.</span><span class="n">expected_calibration_error</span><span class="p">(</span><span class="n">y_true</span><span class="p">,</span> <span class="n">y_pred_proba</span><span class="p">)</span>
+</code></pre></div>
+<p>Lower ECE = better calibration.</p>
+<h2 id="chemical-space">Chemical Space</h2>
+<h3 id="q-how-do-i-visualize-my-molecular-dataset">Q: How do I visualize my molecular dataset?</h3>
+<p>A: Use dimensionality reduction:</p>
+<div class="highlight"><pre><span></span><code><span class="n">X_pca</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">DimensionalityReduction</span><span class="o">.</span><span class="n">pca</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+<span class="n">X_tsne</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">DimensionalityReduction</span><span class="o">.</span><span class="n">tsne</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+<span class="n">X_umap</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">DimensionalityReduction</span><span class="o">.</span><span class="n">umap</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+<span class="c1"># Then plot with matplotlib/plotly</span>
+</code></pre></div>
+<h3 id="q-how-do-i-detect-outliers">Q: How do I detect outliers?</h3>
+<p>A: Use Isolation Forest:</p>
+<div class="highlight"><pre><span></span><code><span class="n">outliers</span><span class="p">,</span> <span class="n">scores</span> <span class="o">=</span> <span class="n">ChemicalSpaceAnalyzer</span><span class="o">.</span><span class="n">outlier_detection</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="q-what-does-coverage-analysis-mean">Q: What does "coverage analysis" mean?</h3>
+<p>A: Checks if your test set comes from the same chemical space as training:</p>
+<div class="highlight"><pre><span></span><code><span class="n">coverage</span> <span class="o">=</span> <span class="n">ChemicalSpaceAnalyzer</span><span class="o">.</span><span class="n">coverage_analysis</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">X_test</span><span class="p">)</span>
+</code></pre></div>
+<p>Low coverage = test molecules are extrapolations (risky predictions).</p>
+<h2 id="integration">Integration</h2>
+<h3 id="q-how-do-i-integrate-chemdiscoveryml-with-moleculardockingkit">Q: How do I integrate ChemDiscoveryML with MolecularDockingKit?</h3>
+<p>A: Pipeline:
+1. MolecularDockingKit: Virtual screen → Top candidates
+2. ChemDiscoveryML: Property prediction → Prioritization
+3. Use docking scores + QSAR predictions for final ranking</p>
+<h3 id="q-can-i-use-chemdiscoveryml-in-a-production-api">Q: Can I use ChemDiscoveryML in a production API?</h3>
+<p>A: Yes! Save your model and serve predictions:</p>
+<div class="highlight"><pre><span></span><code><span class="n">model</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">&quot;model.pkl&quot;</span><span class="p">)</span>
+<span class="c1"># Later...</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">QSARModel</span><span class="p">()</span>
+<span class="n">model</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">&quot;model.pkl&quot;</span><span class="p">)</span>
+<span class="n">predictions</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_new</span><span class="p">)</span>
+</code></pre></div>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="q-rdkit-fails-to-install">Q: RDKit fails to install</h3>
+<p>A: Use conda (more reliable for RDKit):</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>install<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>rdkit
+</code></pre></div>
+<p>Or install in a fresh environment.</p>
+<h3 id="q-invalid-smiles-warnings">Q: "Invalid SMILES" warnings</h3>
+<p>A: Validate SMILES before processing:</p>
+<div class="highlight"><pre><span></span><code><span class="n">valid_mols</span> <span class="o">=</span> <span class="p">[</span><span class="n">m</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">molecules</span> <span class="k">if</span> <span class="n">m</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+</code></pre></div>
+<h3 id="q-tests-fail-with-import-errors">Q: Tests fail with import errors</h3>
+<p>A: Ensure all dependencies are installed:</p>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+pytest<span class="w"> </span>tests/<span class="w"> </span>-v
+</code></pre></div>
+<h3 id="q-memory-issues-with-large-datasets">Q: Memory issues with large datasets</h3>
+<p>A: Use fingerprints (more efficient than descriptors + fingerprints):</p>
+<div class="highlight"><pre><span></span><code><span class="n">fps</span> <span class="o">=</span> <span class="n">DescriptorCalculator</span><span class="o">.</span><span class="n">calculate_fingerprints</span><span class="p">(</span><span class="n">molecules</span><span class="p">)</span>
+<span class="c1"># Use fps directly, not combined X</span>
+</code></pre></div>
+<h2 id="contributing">Contributing</h2>
+<h3 id="q-how-do-i-contribute">Q: How do I contribute?</h3>
+<p>A: See <a href="../contributing/">CONTRIBUTING.md</a>. We welcome pull requests for:
+- Bug fixes
+- New features
+- Documentation improvements
+- Test additions</p>
+<h3 id="q-how-do-i-report-bugs">Q: How do I report bugs?</h3>
+<p>A: Open an issue on <a href="https://github.com/kumaranu/ChemDiscoveryML/issues">GitHub</a> with:
+- Description of the problem
+- Minimal reproducible example
+- Python/library versions</p>
+<h2 id="citation">Citation</h2>
+<h3 id="q-how-do-i-cite-chemdiscoveryml">Q: How do I cite ChemDiscoveryML?</h3>
+<p>A: </p>
+<div class="highlight"><pre><span></span><code><span class="nc">@software</span><span class="p">{</span><span class="nl">chemdiscoveryml</span><span class="p">,</span>
+<span class="w">  </span><span class="na">title</span><span class="p">=</span><span class="s">{ChemDiscoveryML: A QSAR Platform for Drug Discovery}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">author</span><span class="p">=</span><span class="s">{Kumar, Anu}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">year</span><span class="p">=</span><span class="s">{2024}</span><span class="p">,</span>
+<span class="w">  </span><span class="na">url</span><span class="p">=</span><span class="s">{https://github.com/kumaranu/ChemDiscoveryML}</span>
+<span class="p">}</span>
+</code></pre></div>
+<hr />
+<p><strong>Can't find your question?</strong> Open an issue on <a href="https://github.com/kumaranu/ChemDiscoveryML/issues">GitHub</a>!</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
