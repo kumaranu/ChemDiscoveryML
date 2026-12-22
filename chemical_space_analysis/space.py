@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from typing import Tuple, Dict, Union, List
 from sklearn.decomposition import PCA
-from sklearn.manifold import TSNE, umap_learn
+from sklearn.manifold import TSNE
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 import warnings
@@ -95,21 +95,22 @@ class DimensionalityReduction:
             Transformed data array.
         """
         try:
-            scaler = StandardScaler()
-            X_scaled = scaler.fit_transform(X)
-
-            reducer = umap_learn.UMAP(
-                n_components=n_components,
-                n_neighbors=n_neighbors,
-                random_state=random_state,
-            )
-            X_transformed = reducer.fit_transform(X_scaled)
-
-            return X_transformed, reducer
-        except ImportError:
+            import umap
+        except ModuleNotFoundError as exc:
+            if exc.name != "umap":
+                raise
             warnings.warn("UMAP not installed. Install with: pip install umap-learn")
-            # Fall back to t-SNE
             return DimensionalityReduction.tsne(X, n_components, random_state=random_state)
+
+        scaler = StandardScaler()
+        X_scaled = scaler.fit_transform(X)
+        reducer = umap.UMAP(
+            n_components=n_components,
+            n_neighbors=n_neighbors,
+            random_state=random_state,
+        )
+        X_transformed = reducer.fit_transform(X_scaled)
+        return X_transformed, reducer
 
 
 class ChemicalSpaceAnalyzer:
