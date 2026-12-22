@@ -22,6 +22,8 @@ Write tests for all new features. Run the test suite:
 pytest tests/ -v --cov
 ```
 
+GitHub Actions also runs the test suite on pushes and pull requests using Python 3.11.
+
 ## Pull Requests
 
 1. Fork the repository
